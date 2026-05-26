@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Tailwind component */
+.card-size {
+	@apply w-1/3 h-3/4 border-2 shadow rounded-2xl p-6;
+}
+
+
+.giselle {
+  background-color: #0f172a;
+}
+
+#experience .div .div h3:hover {
+  color: #a5f3fc;
+}
